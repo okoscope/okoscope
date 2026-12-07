@@ -9,9 +9,9 @@ resources:
 # the corresponding immutable image has been published successfully.
 images:
   - name: ghcr.io/okoscope/okoscope-server
-    newTag: "6bd2373b046a067140d6198170bd3d6b4d18c324"
+    newTag: "f447296905f4984dc70601565918af2b3c2d3f76"
   - name: ghcr.io/okoscope/okoscope-agent
-    newTag: "6bd2373b046a067140d6198170bd3d6b4d18c324"
+    newTag: "f447296905f4984dc70601565918af2b3c2d3f76"
   - name: ghcr.io/okoscope/okoscope-web
     newTag: "4bfa5a880ee3be8089f64260366ac728fc5fee33"
 
